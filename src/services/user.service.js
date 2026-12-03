@@ -2,7 +2,7 @@ const bcrypt = require('bcrypt');
 const userRepository = require('../repositories/user.repository')
 const AppError = require('../utils/AppError')
 const SALT_ROUND = 10;
-const pick = (obj, keys) => Object.fromEntries(keys.filter((k) => obj[k] !== undefined),map((k)=> [k, obj[k]]));
+const pick = (obj, keys) => Object.fromEntries(keys.filter((k) => obj[k] !== undefined).map((k)=> [k, obj[k]]));
 
 
 module.exports = {
